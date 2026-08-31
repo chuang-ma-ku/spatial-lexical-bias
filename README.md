@@ -7,10 +7,9 @@ Code and data for the EMNLP 2026 paper
 
 ## Release status
 
-- [x] Blender rendering scripts for the four controlled synthetic datasets (`rendering/`)
-- [ ] Dataset annotations and metadata
-- [ ] Rendered images
-- [ ] Evaluation and analysis code
+- [x] Blender rendering scripts for the synthetic datasets (`rendering/`)
+- [ ] Synthetic datasets (rendered images and annotations)
+- [ ] BSTF case analysis results
 
 ## Rendering the synthetic datasets
 
@@ -45,14 +44,8 @@ to Pat Siefring.
 
 ## Citation
 
-```bibtex
-@inproceedings{ma2026spatial,
-  title     = {Mechanistic Diagnostics of Spatial Lexical Bias in Multimodal Large Language Model Spatial Reasoning},
-  author    = {Chuang Ma and Qianying Liu and Tomoyuki Obuchi and Fei Cheng and Wang Yang and Sudong Cai and Shuyuan Zheng and Akiko Aizawa and Sadao Kurohashi},
-  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
-  year      = {2026}
-}
-```
+The BibTeX entry will be added once the EMNLP 2026 proceedings are
+published.
 
 ## License
 
