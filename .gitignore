@@ -1,0 +1,4 @@
+output/
+__pycache__/
+assets/*
+!assets/README.md
